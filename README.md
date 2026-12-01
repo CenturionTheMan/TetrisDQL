@@ -1,6 +1,6 @@
-<img width="800" height="450" alt="const-vs-squared" src="https://github.com/user-attachments/assets/7da237a7-8008-496b-ac68-272762fb36e4" />
-
 # Introduction
+
+<img width="800" height="450" alt="const-vs-squared" src="https://github.com/user-attachments/assets/7da237a7-8008-496b-ac68-272762fb36e4" />
 
 The TetrisDQL project is a Tetris game with a modified scoring system,
 together with an AI agent trained to play it using Deep Q-Learning (DQL).
